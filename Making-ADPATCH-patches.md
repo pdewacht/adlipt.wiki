@@ -119,6 +119,8 @@ Let's search for the Adlib port: "0x388". The first hit is in a long routine:
     000203F0  F8                clc
     000203F1  C3                ret
 
+(Ok, this is a long fragment, but there are no loops, so it's still not too bad.)
+
 The values that are assigned to the `al` register match what is described
 above for the Adlib installation check (04/60/02/FF/etc). So  we've found
 the Adlib detection routine. 
