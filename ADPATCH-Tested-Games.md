@@ -6,63 +6,78 @@ These are not the only games that can be patched though: other games
 that uses the same sound engine as one of these will likely work as
 well. Below the table are notes on specific sound engines.
 
-| Name                                     | Developer / Publisher  | More info                                                       |
-| -----------------------------------------|----------------------- | --------------------------------------------------------------- |
-| Bio Menace                               | Apogee Software        | [Early id Software](#early-id-software)                         |
-| Colonel's Bequest                        | Sierra                 | [Sierra SCI engine](#sierra-sci-engine)                         |
-| Commander Keen: Aliens Ate My Babysitter | id Software            | [Early id Software](#early-id-software)                         |
-| Commander Keen: Goodbye, Galaxy          | id Software            | [Early id Software](#early-id-software)                         |
-| Commander Keen: Keen Dreams              | id Software            | [Softdisk games](#softdisk-games)                               |
-| Dangerous Dave Goes Nutz!                | Softdisk               | [Softdisk games](#softdisk-games)                               |
-| Dangerous Dave's Risky Rescue            | Softdisk               | [Softdisk games](#softdisk-games)                               |
-| Don't Go Alone                           | Accolade               | [Adlib SOUND.COM](#adlib-sound-com)                             |
-| Doom                                     | id Software            | [DMX engine](#dmx-engine)                                       |
-| Doom II                                  | id Software            | [DMX engine](#dmx-engine)                                       |
-| Freddy Pharkas: Frontier Pharmacist      | Sierra                 | [Sierra SCI engine](#sierra-sci-engine)                         |
-| Gabriel Knight: Sins of the Fathers      | Sierra                 | [Sierra SCI engine](#sierra-sci-engine)                         |
-| Heretic                                  | Raven Software         | [DMX engine](#dmx-engine)                                       |
-| Hero's Quest I: So You Want to Be a Hero | Sierra                 | [Sierra SCI engine](#sierra-sci-engine)                         |
-| Jill of the Jungle v1.2                  | Epic MegaGames         | [WORX Toolkit](#worx-toolkit)                                   |
-| Jones in the Fast Lane                   | Sierra                 | [Sierra SCI engine](#sierra-sci-engine)                         |
-| Kiloblaster v2.0                         | Epic MegaGames         | [WORX Toolkit](#worx-toolkit)                                   |
-| King's Quest IV                          | Sierra                 | [Sierra SCI engine](#sierra-sci-engine)                         |
-| King's Quest V                           | Sierra                 | [Sierra SCI engine](#sierra-sci-engine)                         |
-| King's Quest VI                          | Sierra                 | [Sierra SCI engine](#sierra-sci-engine)                         |
-| Laura Bow in: The Dagger of Amon Ra      | Sierra                 | [Sierra SCI engine](#sierra-sci-engine)                         |
-| Leisure Suit Larry I (VGA remake)        | Sierra                 | [Sierra SCI engine](#sierra-sci-engine)                         |
-| Leisure Suit Larry II                    | Sierra                 | [Sierra SCI engine](#sierra-sci-engine)                         |
-| Leisure Suit Larry III                   | Sierra                 | [Sierra SCI engine](#sierra-sci-engine)                         |
-| Major Stryker                            | Apogee Software        | [Early id Software](#early-id-software)                         |
-| Math Rescue                              | Apogee Software        | [WORX Toolkit](#worx-toolkit)                                   |
-| Outlaw 1997                              | Sandbird Software      | [WORX Toolkit](#worx-toolkit)                                   |
-| Police Quest II                          | Sierra                 | [Sierra SCI engine](#sierra-sci-engine)                         |
-| Police Quest III                         | Sierra                 | [Sierra SCI engine](#sierra-sci-engine)                         |
-| Quest for Glory I (VGA remake)           | Sierra                 | [Sierra SCI engine](#sierra-sci-engine)                         |
-| Quest for Glory II                       | Sierra                 | [Sierra SCI engine](#sierra-sci-engine)                         |
-| Quest for Glory III                      | Sierra                 | [Sierra SCI engine](#sierra-sci-engine)                         |
-| Quest for Glory IV                       | Sierra                 | [Sierra SCI engine](#sierra-sci-engine)                         |
-| Raptor: Call of the Shadows              | Apogee Software        | [DMX engine](#dmx-engine)                                       |
-| Realms of Arkania: Blade of Destiny      | Attic Entertainment    | [Miles Audio Interface Library](#miles-audio-interface-library) |
-| Rick Dangerous 2                         | Core Design            | [Adlib SOUND.COM](#adlib-sound-com)                             |
-| SimCity 2000                             | Maxis                  | [Miles Audio Interface Library](#miles-audio-interface-library) |
-| SimHealth                                | Maxis                  | [Miles Audio Interface Library](#miles-audio-interface-library) |
-| Skunny: Back to the Forest               | Copysoft               | [WORX Toolkit](#worx-toolkit) + custom                          |
-| Skunny: Desert Raid                      | Copysoft               | [WORX Toolkit](#worx-toolkit) + custom                          |
-| Skunny: Lost in Space                    | Copysoft               | [WORX Toolkit](#worx-toolkit) + custom                          |
-| Skunny: Save Our Pizzas                  | Copysoft               | [WORX Toolkit](#worx-toolkit) + custom                          |
-| Space Quest I (VGA remake)               | Sierra                 | [Sierra SCI engine](#sierra-sci-engine)                         |
-| Space Quest IV                           | Sierra                 | [Sierra SCI engine](#sierra-sci-engine)                         |
-| Space Quest V                            | Sierra                 | [Sierra SCI engine](#sierra-sci-engine)                         |
-| Spellcasting 101                         | Legend Entertainment   | [Adlib SOUND.COM](#adlib-sound-com)                             |
-| Strife                                   | Rogue Entertainment    | [DMX engine](#dmx-engine)                                       |
-| System Shock                             | Looking Glass          | [Miles Audio Interface Library](#miles-audio-interface-library) |
-| The Elder Scrolls: Arena                 | Bethesda Softworks     | [Miles Audio Interface Library](#miles-audio-interface-library) |
-| The Kingdom of Syree                     | Everlasting Software   | [Adlib SOUND.COM](#adlib-sound-com)                             |
-| Traffic Department 2192                  | Epic MegaGames         | [WORX Toolkit](#worx-toolkit)                                   |
-| Ultima VIII: Pagan                       | Origin Systems         | [Miles Audio Interface Library](#miles-audio-interface-library) |
-| Wolfenstein 3D                           | id Software            | [Early id Software](#early-id-software)                         |
-| Word Rescue                              | Apogee Software        | [WORX Toolkit](#worx-toolkit)                                   |
-| Xargon v3.0                              | Epic MegaGames         | [WORX Toolkit](#worx-toolkit)                                   |
+(Of course, most games will work with the TSR and won't need
+patching. Patching is needed if you have a 8086 or 286 CPU,
+because the TSR won't run on your system. It's also needed for
+games that use a DOS extender and run their Adlib code in
+"protected mode".)
+
+| Name                                     | Company              | More info                                                       |
+| -----------------------------------------|--------------------- | --------------------------------------------------------------- |
+| Bio Menace                               | Apogee Software      | [Early id Software](#early-id-software)                         |
+| Colonel's Bequest                        | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| Commander Keen: Aliens Ate My Babysitter | id Software          | [Early id Software](#early-id-software)                         |
+| Commander Keen: Goodbye, Galaxy          | id Software          | [Early id Software](#early-id-software)                         |
+| Commander Keen: Keen Dreams              | id Software          | [Softdisk games](#softdisk-games)                               |
+| Dangerous Dave Goes Nutz!                | Softdisk             | [Softdisk games](#softdisk-games)                               |
+| Dangerous Dave's Risky Rescue            | Softdisk             | [Softdisk games](#softdisk-games)                               |
+| Day of the Tentacle                      | LucasArts            | [LucasArts](#lucasarts)                                         |
+| Don't Go Alone                           | Accolade             | [Adlib SOUND.COM](#adlib-sound-com)                             |
+| Doom                                     | id Software          | [DMX engine](#dmx-engine)                                       |
+| Doom II                                  | id Software          | [DMX engine](#dmx-engine)                                       |
+| Freddy Pharkas: Frontier Pharmacist      | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| Gabriel Knight: Sins of the Fathers      | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| Heretic                                  | Raven Software       | [DMX engine](#dmx-engine)                                       |
+| Hero's Quest I: So You Want to Be a Hero | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| Hocus Pocus                              | Apogee Software      |                                                                 |
+| Indiana Jones and the Fate of Atlantis   | LucasArts            | [LucasArts](#lucasarts)                                         |
+| Indiana Jones and the Last Crusade       | LucasArts            | [LucasArts](#lucasarts)                                         |
+| Jill of the Jungle v1.2                  | Epic MegaGames       | [WORX Toolkit](#worx-toolkit)                                   |
+| Jones in the Fast Lane                   | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| Kiloblaster v2.0                         | Epic MegaGames       | [WORX Toolkit](#worx-toolkit)                                   |
+| King's Quest IV                          | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| King's Quest V                           | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| King's Quest VI                          | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| Laura Bow in: The Dagger of Amon Ra      | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| Leisure Suit Larry I (VGA remake)        | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| Leisure Suit Larry II                    | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| Leisure Suit Larry III                   | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| Loom                                     | LucasArts            | [LucasArts](#lucasarts)                                         |
+| Major Stryker                            | Apogee Software      | [Early id Software](#early-id-software)                         |
+| Math Rescue                              | Apogee Software      | [WORX Toolkit](#worx-toolkit)                                   |
+| Monkey Island 2: LeChuck's Revenge       | LucasArts            | [LucasArts](#lucasarts)                                         |
+| Outlaw 1997                              | Sandbird Software    | [WORX Toolkit](#worx-toolkit)                                   |
+| Police Quest II                          | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| Police Quest III                         | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| Quest for Glory I (VGA remake)           | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| Quest for Glory II                       | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| Quest for Glory III                      | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| Quest for Glory IV                       | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| Raptor: Call of the Shadows              | Apogee Software      | [DMX engine](#dmx-engine)                                       |
+| Realms of Arkania: Blade of Destiny      | Attic Entertainment  | [Miles Audio Interface Library](#miles-audio-interface-library) |
+| Realms of Chaos                          | Apogee Software      |                                                                 |
+| Rick Dangerous 2                         | Core Design          | [Adlib SOUND.COM](#adlib-sound-com)                             |
+| Sam & Max Hit the Road                   | LucasArts            | [LucasArts](#lucasarts)                                         |
+| SimCity 2000                             | Maxis                | [Miles Audio Interface Library](#miles-audio-interface-library) |
+| SimHealth                                | Maxis                | [Miles Audio Interface Library](#miles-audio-interface-library) |
+| Skunny: Back to the Forest               | Copysoft             | [WORX Toolkit](#worx-toolkit) + custom                          |
+| Skunny: Desert Raid                      | Copysoft             | [WORX Toolkit](#worx-toolkit) + custom                          |
+| Skunny: Lost in Space                    | Copysoft             | [WORX Toolkit](#worx-toolkit) + custom                          |
+| Skunny: Save Our Pizzas                  | Copysoft             | [WORX Toolkit](#worx-toolkit) + custom                          |
+| Space Quest I (VGA remake)               | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| Space Quest IV                           | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| Space Quest V                            | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| Spellcasting 101                         | Legend Entertainment | [Adlib SOUND.COM](#adlib-sound-com)                             |
+| Strife                                   | Rogue Entertainment  | [DMX engine](#dmx-engine)                                       |
+| System Shock                             | Looking Glass        | [Miles Audio Interface Library](#miles-audio-interface-library) |
+| The Elder Scrolls: Arena                 | Bethesda Softworks   | [Miles Audio Interface Library](#miles-audio-interface-library) |
+| The Kingdom of Syree                     | Everlasting Software | [Adlib SOUND.COM](#adlib-sound-com)                             |
+| The Secret of Monkey Island              | LucasArts            | [LucasArts](#lucasarts)                                         |
+| Traffic Department 2192                  | Epic MegaGames       | [WORX Toolkit](#worx-toolkit)                                   |
+| Ultima VIII: Pagan                       | Origin Systems       | [Miles Audio Interface Library](#miles-audio-interface-library) |
+| Wolfenstein 3D                           | id Software          | [Early id Software](#early-id-software)                         |
+| Word Rescue                              | Apogee Software      | [WORX Toolkit](#worx-toolkit)                                   |
+| Xargon v3.0                              | Epic MegaGames       | [WORX Toolkit](#worx-toolkit)                                   |
 
 # Sound engines
 
@@ -78,6 +93,7 @@ The Adlib driver will usually be a file named something like this:
     A16ADLIB.DLL   A16SBFM.DLL
     A32ADLIB.DLL   A32SBFM.DLL
     A32ADLIB.DRV   A32SBFM.DRV
+    ADLIB.MDI
 
 (There's no meaningful difference between the Adlib and Sound Blaster
 FM driver. If the game doesn't offer an Adlib option, you can patch
@@ -169,3 +185,12 @@ but were later re-released using WORX Toolkit.
 
 Note 2: The Skunny games seem to use WORX only for sound effects. They
 use different code for music.
+
+
+## LucasArts
+
+This covers most of LucasArts' adventures and probably a few of
+the X-Wing games as well.
+
+You'll need to patch the main EXE file and, if they exist,
+ADLIB.IMS or FM2.MDR as well.
