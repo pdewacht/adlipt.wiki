@@ -12,6 +12,8 @@ because the TSR won't run on your system. It's also needed for
 games that use a DOS extender and run their Adlib code in
 "protected mode".)
 
+Vogons user Artigkar has been collecting demo versions of patchable games: https://www.vogons.org/viewtopic.php?f=62&t=66024&hilit=adpatch
+
 | Name                                     | Company              | More info                                                       |
 | -----------------------------------------|--------------------- | --------------------------------------------------------------- |
 | Bio Menace                               | Apogee Software      | [Early id Software](#early-id-software)                         |
