@@ -1,4 +1,6 @@
-To create ADPATCH patches you need to have a basic understanding how x86 machine code works. You don't need to be able to write it, but you need to be able to figure out what happens in short fragments.
+To create ADPATCH patches you need to have a basic understanding how x86 machine code works. You don't need to be an expert, you just need to be able to figure out what happens in short fragments.
+
+A good way of practicing is to take the source code of some old game ([here's a good collection](https://www.classicdosgames.com/misc/source.html)), figure out how the sound functions work, and then try to find the equivalent x86 code in the published EXE. The rest of this page will assume that you don't have access to the game's source, which is more typical :)
 
 ## Some Adlib Theory
 
