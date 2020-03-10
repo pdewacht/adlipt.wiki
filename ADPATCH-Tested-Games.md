@@ -16,13 +16,16 @@ Vogons user Artigkar has been collecting demo versions of patchable games: https
 
 | Name                                     | Company              | More info                                                       |
 | -----------------------------------------|--------------------- | --------------------------------------------------------------- |
+| Arkanoid II: The Revenge of DOH          | Taito                |                                                                 |
 | Bio Menace                               | Apogee Software      | [Early id Software](#early-id-software)                         |
+| Bubble Bobble                            | Taito                |                                                                 |
 | Colonel's Bequest                        | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
 | Commander Keen: Aliens Ate My Babysitter | id Software          | [Early id Software](#early-id-software)                         |
 | Commander Keen: Goodbye, Galaxy          | id Software          | [Early id Software](#early-id-software)                         |
 | Commander Keen: Keen Dreams              | id Software          | [Softdisk games](#softdisk-games)                               |
 | Dangerous Dave Goes Nutz!                | Softdisk             | [Softdisk games](#softdisk-games)                               |
 | Dangerous Dave's Risky Rescue            | Softdisk             | [Softdisk games](#softdisk-games)                               |
+| Dark Ages                                | Apogee Software      |                                                                 |
 | Day of the Tentacle                      | LucasArts            | [LucasArts](#lucasarts)                                         |
 | Don't Go Alone                           | Accolade             | [Adlib SOUND.COM](#adlib-sound-com)                             |
 | Doom                                     | id Software          | [DMX engine](#dmx-engine)                                       |
@@ -51,14 +54,17 @@ Vogons user Artigkar has been collecting demo versions of patchable games: https
 | Outlaw 1997                              | Sandbird Software    | [WORX Toolkit](#worx-toolkit)                                   |
 | Police Quest II                          | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
 | Police Quest III                         | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
+| Qix                                      | Taito                | (In-game sound is PC-speaker)                                   |
 | Quest for Glory I (VGA remake)           | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
 | Quest for Glory II                       | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
 | Quest for Glory III                      | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
 | Quest for Glory IV                       | Sierra               | [Sierra SCI engine](#sierra-sci-engine)                         |
 | Raptor: Call of the Shadows              | Apogee Software      | [DMX engine](#dmx-engine)                                       |
+| Rastan                                   | Taito                |                                                                 |
 | Realms of Arkania: Blade of Destiny      | Attic Entertainment  | [Miles Audio Interface Library](#miles-audio-interface-library) |
 | Realms of Chaos                          | Apogee Software      |                                                                 |
 | Rick Dangerous 2                         | Core Design          | [Adlib SOUND.COM](#adlib-sound-com)                             |
+| Rise of the Triad                        | Apogee Software      |                                                                 |
 | Sam & Max Hit the Road                   | LucasArts            | [LucasArts](#lucasarts)                                         |
 | SimCity 2000                             | Maxis                | [Miles Audio Interface Library](#miles-audio-interface-library) |
 | SimHealth                                | Maxis                | [Miles Audio Interface Library](#miles-audio-interface-library) |
